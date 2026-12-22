@@ -1,0 +1,212 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>TECH DROP | Shop Now</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=Bungee&display=swap" rel="stylesheet">
+
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background: #F4F6FA;
+    font-family: 'Space Grotesk', sans-serif;
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 30px;
+    color: #151A30;
+}
+
+.product-card {
+    width: 100%;
+    max-width: 390px;
+    background: white;
+    border-radius: 28px;
+    padding: 20px;
+    box-shadow: 0 15px 45px rgba(20,30,60,0.08);
+    transition: 0.3s ease;
+}
+
+.product-card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 22px 55px rgba(20,30,60,0.13);
+}
+
+.top {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 15px;
+}
+
+.logo {
+    font-size: 17px;
+    font-weight: 700;
+    letter-spacing: -1px;
+}
+
+.tag {
+    background: #DFFF65;
+    padding: 7px 13px;
+    border-radius: 20px;
+    font-size: 10px;
+    font-weight: 700;
+}
+
+.product-image {
+    background: #EAF0FF;
+    border-radius: 20px;
+    height: 280px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    overflow: hidden;
+    margin-bottom: 23px;
+}
+
+.product-image img {
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+    padding: 15px;
+    transition: 0.4s ease;
+}
+
+.product-image:hover img {
+    transform: scale(1.08) rotate(-3deg);
+}
+
+.category {
+    color: #75809A;
+    font-size: 11px;
+    font-weight: 700;
+    letter-spacing: 2px;
+    margin-bottom: 8px;
+}
+
+h1 {
+    font-family: 'Bungee', cursive;
+    font-size: 28px;
+    line-height: 1.2;
+    margin-bottom: 12px;
+}
+
+.description {
+    color: #7B8294;
+    font-size: 13px;
+    line-height: 1.7;
+    margin-bottom: 20px;
+}
+
+.price-row {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin-bottom: 20px;
+}
+
+.price {
+    font-size: 25px;
+    font-weight: 700;
+}
+
+.stock {
+    font-size: 11px;
+    color: #438C55;
+    font-weight: 700;
+}
+
+.buy-btn {
+    width: 100%;
+    border: none;
+    border-radius: 15px;
+    padding: 17px;
+    background: #435BFF;
+    color: white;
+    font-family: 'Space Grotesk', sans-serif;
+    font-size: 14px;
+    font-weight: 700;
+    letter-spacing: 1px;
+    cursor: pointer;
+    transition: 0.3s ease;
+}
+
+.buy-btn:hover {
+    background: #DFFF65;
+    color: #151A30;
+    transform: scale(1.04);
+    box-shadow: 0 8px 20px rgba(67,91,255,0.2);
+}
+
+.buy-btn:active {
+    transform: scale(0.96);
+}
+
+@media (max-width: 480px) {
+    body {
+        padding: 18px;
+    }
+
+    .product-card {
+        max-width: 350px;
+    }
+
+    .product-image {
+        height: 240px;
+    }
+
+    h1 {
+        font-size: 24px;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<div class="product-card">
+
+    <div class="top">
+        <div class="logo">TECH DROP.</div>
+        <div class="tag">HOT PICK ✦</div>
+    </div>
+
+    <div class="product-image">
+        <img
+        src="https://images.unsplash.com/photo-1505740420928-5e560c06d30e?w=800"
+        alt="Modern wireless headphones">
+    </div>
+
+    <p class="category">AUDIO / WIRELESS</p>
+
+    <h1>SONIC<br>BEATS.</h1>
+
+    <p class="description">
+        Your playlist deserves better.
+        Experience immersive sound, wireless freedom
+        and all-day comfort in one sleek design.
+    </p>
+
+    <div class="price-row">
+        <span class="price">$89.99</span>
+        <span class="stock">● IN STOCK</span>
+    </div>
+
+    <button class="buy-btn"
+    onclick="alert('Ready to make it yours? 🛍️')">
+        BUY NOW ↗
+    </button>
+
+</div>
+
+</body>
+</html>
